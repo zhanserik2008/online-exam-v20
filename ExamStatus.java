@@ -1,3 +1,6 @@
 public enum ExamStatus {
-    CREATED
+    CREATED,
+    STARTED,
+    SUBMITTED,
+    REVIEWED
 }
