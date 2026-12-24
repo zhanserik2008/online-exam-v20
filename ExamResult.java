@@ -1,3 +1,5 @@
+import java.math.BigDecimal;
+
 public class ExamResult {
-    public double score;
+    public BigDecimal score;
 }
