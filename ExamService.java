@@ -1,3 +1,6 @@
+import java.io.FileInputStream;
+import java.util.Properties;
+
 public class ExamService {
     public void startExam() {
         System.out.println("Емтихан басталды.");
@@ -7,7 +10,7 @@ public class ExamService {
         System.out.println("Нәтиже жарияланды: " + result.score + " балл");
     }
 
-    public boolean isPassed(double score) {
-        return score >= 60;
+    public boolean isPassed(double score, double threshold) {
+        return score >= threshold;
     }
 }
